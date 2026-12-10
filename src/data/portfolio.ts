@@ -27,7 +27,8 @@ export const profile = {
 
 // Photos live in /public/images — swap files there to change them.
 export const photos = {
-  portrait: "/images/aditya-portrait.jpg", // About card + hero avatar
+  avatar: "/images/aditya-avatar.jpg", // Hero circle (square face crop of the portrait)
+  portrait: "/images/aditya-portrait.jpg", // About card
   side: "/images/aditya-side.jpg", // Contact section
   mountains: "/images/aditya-mountains.webp", // "Beyond the code" scroll-expand
 };

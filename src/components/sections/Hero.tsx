@@ -23,12 +23,13 @@ export default function Hero() {
           <div className="absolute -inset-1 animate-[spin_6s_linear_infinite] rounded-full bg-[conic-gradient(from_0deg,#8b5cf6,#22d3ee,#f472b6,#8b5cf6)] blur-[2px]" />
           <div className="relative h-full w-full overflow-hidden rounded-full border-4 border-background">
             <Image
-              src={photos.portrait}
+              src={photos.avatar}
               alt={profile.name}
               fill
-              sizes="128px"
+              sizes="(min-width: 640px) 128px, 112px"
+              quality={90}
               priority
-              className="scale-[2.1] object-cover object-[50%_28%]"
+              className="object-cover"
             />
           </div>
         </div>
