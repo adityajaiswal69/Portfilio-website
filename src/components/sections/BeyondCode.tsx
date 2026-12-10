@@ -24,7 +24,7 @@ export default function BeyondCode() {
         overlayScrim={0.55}
       >
         <div className="mt-auto flex flex-col items-center pb-24">
-          <p className="section-label mb-3">// Off the keyboard</p>
+          <p className="section-label mb-3">{"// Off the keyboard"}</p>
           <h3 className="max-w-3xl font-[family-name:var(--font-display)] text-3xl font-bold text-white [text-shadow:0_2px_20px_rgba(0,0,0,0.6)] sm:text-5xl">
             Chasing views, quiet mornings and fresh ideas.
           </h3>
