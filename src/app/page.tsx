@@ -1,6 +1,5 @@
 import ClickSpark from "@/components/reactbits/ClickSpark";
 import FadeContent from "@/components/reactbits/FadeContent";
-import SwarmCursor from "@/components/reactbits/SwarmCursor";
 import DockNav from "@/components/DockNav";
 import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
@@ -46,17 +45,6 @@ export default function Home() {
           <Contact />
         </Fade>
       </main>
-
-      {/* Full-screen particle swarm that follows the cursor; clicks pass through it. */}
-      <SwarmCursor
-        className="!fixed inset-0 z-[60] !h-screen !w-screen pointer-events-none"
-        count={600}
-        size={2.4}
-        color="#a78bfa"
-        accentColor="#22d3ee"
-        spread={80}
-        clickEffect="pulse"
-      />
       <DockNav />
     </ClickSpark>
   );

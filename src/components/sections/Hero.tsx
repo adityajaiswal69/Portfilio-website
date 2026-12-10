@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { ArrowDown, Mail, MapPin, Sparkles } from "lucide-react";
-import Aurora from "@/components/reactbits/Aurora";
 import SplitText from "@/components/reactbits/SplitText";
 import RotatingText from "@/components/reactbits/RotatingText";
 import ShinyText from "@/components/reactbits/ShinyText";
@@ -16,18 +15,8 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden px-4 pt-24 pb-32"
+      className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden bg-[#110d22] px-4 pt-24 pb-32"
     >
-      <div className="pointer-events-none absolute inset-0 opacity-90">
-        <Aurora
-          colorStops={["#5b21b6", "#22d3ee", "#db2777"]}
-          amplitude={1.1}
-          blend={0.55}
-          speed={0.6}
-        />
-      </div>
-      <div className="bg-grid pointer-events-none absolute inset-0" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-b from-transparent to-background" />
 
       <div className="relative z-10 flex max-w-5xl flex-col items-center text-center">
         <div className="relative mb-6 h-28 w-28 sm:h-32 sm:w-32">
