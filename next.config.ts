@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components is off: this is a fully static single page, and several
+  // React Bits animation components use Math.random() during render.
   turbopack: {
     rules: {
       "*.css": {

@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aditya Jaiswal — Portfolio
 
-## Getting Started
+Animated personal portfolio built with **Next.js 16**, **Tailwind CSS v4** and components from [React Bits](https://reactbits.dev).
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3006
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Edit content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+All text lives in [`src/data/portfolio.ts`](src/data/portfolio.ts): profile, skills, experience, projects, education.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Adding project links:** set `live` and/or `github` on each project. Empty strings show a "Link coming soon" badge.
 
-## Learn More
+**Resume download:** put your PDF in `public/` and set `profile.resume`.
 
-To learn more about Next.js, take a look at the following resources:
+## Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/app/page.tsx` — assembles the sections
+- `src/components/sections/` — Hero, About, Skills, Experience, Projects, Education, Contact
+- `src/components/DockNav.tsx` — floating macOS-style dock navigation
+- `src/components/reactbits/` — React Bits components (Aurora, SplitText, RotatingText, BlurText, ShinyText, GradientText, DecryptedText, ScrollReveal, ScrollVelocity, SpotlightCard, TiltedCard, StarBorder, Magnet, CountUp, AnimatedContent, ClickSpark, Dock)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Push to GitHub and import into [Vercel](https://vercel.com/new) — no config needed.
